@@ -1,0 +1,78 @@
+/* Body */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to right, #000000, #434343);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Navigation (Step 1) */
+nav {
+  display: flex;
+  justify-content: centre;
+  background-color: #222;
+  padding: 20px;
+  width: 100%;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Content Wrapper (Step 2) */
+.content-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 50px;
+}
+
+/* Card */
+.card {
+  background: #ffffff;
+  width: 300px;
+  min-height: 400px;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  border: 2px solid #333;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  transition: 0.3s;
+}
+
+/* Name */
+#profile-name {
+  font-size: 26px;
+  color: #111111;
+  margin-bottom: 15px;
+}
+
+/* Info text */
+.card-info {
+  font-size: 14px;
+  color: #555555;
+}
+
+/* Image (Step 3) */
+.profile-img {
+  /* width: 1000px; */   /* required comment */
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+/* Hover effect */
+.card:hover {
+  transform: scale(1.05);
+}
